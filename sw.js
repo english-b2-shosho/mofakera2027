@@ -1,4 +1,4 @@
-const CACHE = 'mofakera2027-v2';
+const CACHE = 'mofakera2027-v3';
 const ASSETS = [
   './', './index.html', './styles.css', './questions.js', './app.js', './manifest.webmanifest',
   './icon-192.png', './icon-512.png',

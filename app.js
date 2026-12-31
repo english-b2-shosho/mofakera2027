@@ -184,7 +184,7 @@ function autosize(ta) {
 /* ---------- topbar ---------- */
 function renderTopbar() {
   $('#topbar').innerHTML = `<div class="row">
-    <div class="brand">${ico('i-book')}<div><b>مفكرة ٢٠٢٧</b><small>${notStarted() ? 'لسه فاضل شوية ونبدأ' : isOver() ? 'خلصت السنة، الف مبروك' : 'يوم ' + ar(todayIndex() + 1) + ' من ٣٦٥'}</small></div></div>
+    <div class="brand">${ico('i-book')}<div><b>مفكرة ٢٠٢٧</b><small><span class="sho">The Sho</span> · ${notStarted() ? 'لسه فاضل شوية ونبدأ' : isOver() ? 'خلصت السنة، الف مبروك' : 'يوم ' + ar(todayIndex() + 1) + ' من ٣٦٥'}</small></div></div>
     <div style="display:flex;gap:8px">
       <button class="top-icon" data-act="theme" title="الوضع الليلي">${ico(S.theme === 'night' ? 'i-sun' : 'i-moon')}</button>
       <button class="top-icon" data-act="search" title="بحث">${ico('i-search')}</button>
@@ -610,6 +610,7 @@ function viewMe() {
       ${photo}
       <h1>${esc(S.name || 'أنا')}</h1>
       <div class="tagline">${esc(S.tagline || 'اكتبي جملة تعرّفي بيها نفسك')}</div>
+      <div class="thesho">The Sho</div>
       <button class="btn btn-ghost" data-act="photo" style="padding:8px 16px;font-size:12.5px">تغيير الصورة</button>
     </div>
     <div class="stats">
